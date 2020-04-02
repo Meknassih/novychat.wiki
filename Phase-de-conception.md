@@ -1,4 +1,4 @@
-## Phase de conception
+## Introduction
 
 La phase de conception aborde une méthode afin d'établir des maquettes pour la future application.
 
