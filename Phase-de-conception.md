@@ -43,4 +43,4 @@ Nous avons mis en place des wireframes pour orienter le design du produit lors d
 ![Side menu wireframe image](https://drive.google.com/file/d/1pFRYr-RdK-7lu3H6GFJnj3dobu7G3SjW/view?usp=sharing)
 
 * Vue création de salon
-![Messaging wireframe image](https://drive.google.com/file/d/1bG-u2KfV1FAQVvc03E5orDCCEnuWsSbY/view?usp=sharing)
+![Messaging wireframe image](https://drive.google.com/file/d/1bG-u2KfV1FAQVvc03E5orDCCEnuWsSbY/preview)
