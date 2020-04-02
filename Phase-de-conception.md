@@ -23,4 +23,9 @@ Comme Marla, beaucoup de personnes curieuses tombent sur des communautés fascin
 Les besoins principaux des utilisateurs peuvent s'énumérer comme tel:
 * avoir une identité dans une communauté en ligne
 * connaître les personnes actives en ce moment afin de pouvoir interagir avec elles
+* regrouper des personnes autour d'un même centre d'intérêt dans un salon
+* pouvoir envoyer des messages instantanément aux personnes actives d'un salon
+* pouvoir passer en revue tout ce qui s'est dit dans un salon
+* créer des salons pour des sujets qui n'existent pas encore
+* supprimer son compte et ne plus pouvoir être retrouvé dans la communauté
 
