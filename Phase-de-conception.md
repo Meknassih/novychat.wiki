@@ -20,7 +20,7 @@ Comme Marla, beaucoup de personnes curieuses tombent sur des communautés fascin
 
 ## Arbre du parcours utilisateur
 
-![Userflow tree image](https://drive.google.com/uc?export=view&id=1c5EVjc2JyPzCVlSBfBCC7HoQHPOHWcLY)
+![Userflow tree image](https://i.imgur.com/vRlYQTW.png)
 
 ## Tâches utilisateurs
 
@@ -38,13 +38,13 @@ Les besoins principaux des utilisateurs peuvent s'énumérer comme tel:
 Nous avons mis en place des wireframes pour orienter le design du produit lors du développement. Ce sont des wireframes pour mobiles car notre application vise principalement les appareils mobiles et dans un second temps, les appareils avec des écrans plus grand tels que les PC.
 
 * Vue inscription et connexion
-![Authentication wireframe image](https://drive.google.com/uc?export=view&id=13Ydsl4GZ17HwUC5FhELpOW51MOAdGvUu)
+![Authentication wireframe image](https://i.imgur.com/Mb9Pi0x.png)
 
 * Vue discussion
-![Messaging wireframe image](https://drive.google.com/uc?export=view&id=1iro_KlYnSAYDgYspwv9jD7HHWyn-2ez3)
+![Messaging wireframe image](https://i.imgur.com/LJL4q1e.png)
 
 * Vue menu latéral
-![Side menu wireframe image](https://drive.google.com/uc?export=view&id=1pFRYr-RdK-7lu3H6GFJnj3dobu7G3SjW)
+![Side menu wireframe image](https://i.imgur.com/rGwekZ4.png)
 
 * Vue création de salon
-![Messaging wireframe image](https://drive.google.com/uc?export=view&id=1bG-u2KfV1FAQVvc03E5orDCCEnuWsSbY)
+![Messaging wireframe image](https://i.imgur.com/OsnsLjS.png)
