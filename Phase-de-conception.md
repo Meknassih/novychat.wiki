@@ -18,6 +18,10 @@ Comme Marla, beaucoup de personnes curieuses tombent sur des communautés fascin
 
 ## Scenarios
 
+## Arbre du parcours utilisateur
+
+![Userflow tree image](https://drive.google.com/uc?export=view&id=1c5EVjc2JyPzCVlSBfBCC7HoQHPOHWcLY)
+
 ## Tâches utilisateurs
 
 Les besoins principaux des utilisateurs peuvent s'énumérer comme tel:
