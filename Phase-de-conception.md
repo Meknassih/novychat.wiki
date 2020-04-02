@@ -1,0 +1,26 @@
+## Phase de conception
+
+La phase de conception aborde une méthode afin d'établir des maquettes pour la future application.
+
+En particulier, il est utilisé les outils d'Interface Homme Machine (IHM). Ils consistent à établir des personas, puis des scénarios, de ces derniers on extrait des tâches utilisateurs.
+
+## Personas
+
+Nous allons étudier deux personas différents qui souhaitent communiquer.
+
+### Carl
+
+Carl est étudiant en informatique, il cherche à faire de sa passion un métier. Dans son temps libre, il souhaite discuter avec d'autres passionnés d'informatique afin de recueillir de nouvelles idées et d'être à jour dans ce secteur. D'autre part, il aime aussi débattre sur divers sujets comme le sport ou la politique avec des inconnus. C'est une personne organisée, qui a de l'initiative, qui crée le débat et qui sait le diriger à la façon d'un animateur d'émission.
+
+### Marla
+
+Comme Marla, beaucoup de personnes curieuses tombent sur des communautés fascinantes sur Internet grâce aux forums et à d'autres types de plateformes sociales. Marla est une adulte qui aime bien découvrir des personnalités intéressantes en dehors du travail en rencontrant de nouvelles personnes de façon virtuelle. Elle n'est pas très extravertie et reste plutôt passive, mais elle apprécie observer des personnes interagir.
+
+## Scenarios
+
+## Tâches utilisateurs
+
+Les besoins principaux des utilisateurs peuvent s'énumérer comme tel:
+* avoir une identité dans une communauté en ligne
+* connaître les personnes actives en ce moment afin de pouvoir interagir avec elles
+
