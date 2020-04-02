@@ -31,7 +31,16 @@ Les besoins principaux des utilisateurs peuvent s'énumérer comme tel:
 
 ## Wireframes
 
-Nous avons mis en place des wireframes pour orienter le design du produit lors du développement.
+Nous avons mis en place des wireframes pour orienter le design du produit lors du développement. Ce sont des wireframes pour mobiles car notre application vise principalement les appareils mobiles et dans un second temps, les appareils avec des écrans plus grand tels que les PC.
 
 * Vue inscription et connexion
-![Authentication wireframe image](https://adobe.ly/2UULWdD)
+![Authentication wireframe image](https://drive.google.com/file/d/13Ydsl4GZ17HwUC5FhELpOW51MOAdGvUu/view?usp=sharing)
+
+* Vue discussion
+![Messaging wireframe image](https://drive.google.com/file/d/1iro_KlYnSAYDgYspwv9jD7HHWyn-2ez3/view?usp=sharing)
+
+* Vue menu latéral
+![Side menu wireframe image](https://drive.google.com/file/d/1pFRYr-RdK-7lu3H6GFJnj3dobu7G3SjW/view?usp=sharing)
+
+* Vue création de salon
+![Messaging wireframe image](https://drive.google.com/file/d/1bG-u2KfV1FAQVvc03E5orDCCEnuWsSbY/view?usp=sharing)
