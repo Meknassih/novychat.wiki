@@ -29,3 +29,9 @@ Les besoins principaux des utilisateurs peuvent s'énumérer comme tel:
 * créer des salons pour des sujets qui n'existent pas encore
 * supprimer son compte et ne plus pouvoir être retrouvé dans la communauté
 
+## Wireframes
+
+Nous avons mis en place des wireframes pour orienter le design du produit lors du développement.
+
+* Vue inscription et connexion
+![Authentication wireframe image](https://adobe.ly/2UULWdD)
