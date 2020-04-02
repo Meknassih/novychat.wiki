@@ -19,7 +19,9 @@ Comme Marla, beaucoup de personnes curieuses tombent sur des communautés fascin
 ## Scenarios
 
 ## Arbre du parcours utilisateur
-<img src="https://i.imgur.com/vRlYQTW.png" alt="Userflow tree image" height="512"/>
+<p align="center">
+<img src="https://i.imgur.com/vRlYQTW.png" alt="Userflow tree image" height="356"/>
+</p>
 
 ## Tâches utilisateurs
 
@@ -32,18 +34,26 @@ Les besoins principaux des utilisateurs peuvent s'énumérer comme tel:
 * créer des salons pour des sujets qui n'existent pas encore
 * supprimer son compte et ne plus pouvoir être retrouvé dans la communauté
 
-## Wireframes
+## _Wireframes_ de l'application
 
-Nous avons mis en place des wireframes pour orienter le design du produit lors du développement. Ce sont des wireframes pour mobiles car notre application vise principalement les appareils mobiles et dans un second temps, les appareils avec des écrans plus grand tels que les PC.
+Nous avons mis en place des _wireframes_ à l'aide de l'outil [Adobe XD](https://www.adobe.com/products/xd.html) pour orienter le design du produit lors du développement. Ce sont des _wireframes _pour mobiles car notre application vise principalement les appareils mobiles et dans un second temps, les appareils avec des écrans plus grand tels que les PC.
 
 ### Vue inscription et connexion
-<img src="https://i.imgur.com/Mb9Pi0x.png" alt="Authentication wireframe image" height="256"/>
+<p align="center">
+<img src="https://i.imgur.com/Mb9Pi0x.png" alt="Authentication wireframe image" height="456"/>
+</p>
 
 ### Vue discussion
-<img src="https://i.imgur.com/LJL4q1e.png" alt="Messaging wireframe image" height="256"/>
+<p align="center">
+<img src="https://i.imgur.com/LJL4q1e.png" alt="Messaging wireframe image" height="456"/>
+</p>
 
 ### Vue menu latéral
-<img src="https://i.imgur.com/rGwekZ4.png" alt="Side menu wireframe image" height="256"/>
+<p align="center">
+<img src="https://i.imgur.com/rGwekZ4.png" alt="Side menu wireframe image" height="456"/>
+</p>
 
 ### Vue création de salon
-<img src="https://i.imgur.com/OsnsLjS.png" alt="Room creation form wireframe image" height="256"/>
+<p align="center">
+<img src="https://i.imgur.com/OsnsLjS.png" alt="Room creation form wireframe image" height="456"/>
+</p>
