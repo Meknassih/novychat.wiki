@@ -36,7 +36,7 @@ Les besoins principaux des utilisateurs peuvent s'énumérer comme tel:
 
 ## _Wireframes_ de l'application
 
-Nous avons mis en place des _wireframes_ à l'aide de l'outil [Adobe XD](https://www.adobe.com/products/xd.html) pour orienter le design du produit lors du développement. Ce sont des _wireframes _pour mobiles car notre application vise principalement les appareils mobiles et dans un second temps, les appareils avec des écrans plus grand tels que les PC.
+Nous avons mis en place des _wireframes_ à l'aide de l'outil [Adobe XD](https://www.adobe.com/products/xd.html) pour orienter le design du produit lors du développement. Ce sont des _wireframes_ pour mobiles car notre application vise principalement les appareils mobiles et dans un second temps, les appareils avec des écrans plus grand tels que les PC.
 
 ### Vue inscription et connexion
 <p align="center">
