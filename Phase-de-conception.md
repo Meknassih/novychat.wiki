@@ -6,7 +6,7 @@ En particulier, il est utilisé les outils d'Interface Homme Machine (IHM). Ils 
 
 ## Personas
 
-Nous allons étudier deux personas différents qui souhaitent communiquer.
+Nous allons étudier deux personas différents qui souhaitent communiquer à travers Internet.
 
 ### Carl
 
@@ -17,6 +17,12 @@ Carl est étudiant en informatique, il cherche à faire de sa passion un métier
 Comme Marla, beaucoup de personnes curieuses tombent sur des communautés fascinantes sur Internet grâce aux forums et à d'autres types de plateformes sociales. Marla est une adulte qui aime bien découvrir des personnalités intéressantes en dehors du travail en rencontrant de nouvelles personnes de façon virtuelle. Elle n'est pas très extravertie et reste plutôt passive, mais elle apprécie observer des personnes interagir.
 
 ## Scenarios
+### Modérer et promouvoir un débat
+Carl passe beaucoup de temps sur les groupes Facebook et poste plusieurs questions et informations diverses en accord avec les thèmes de chaque groupe. Dans certains groupes, il est modérateur vu son implication dans ceux-ci. Souvent la discussion avec les autres membres continue dans les commentaires, mais ce n'est pas une messagerie qu'il trouve pratique.
+
+### S'inspirer de nouvelles idées
+Un chat global permet souvent d'observer une communauté vivante en pleine action. Marla qui parfois se sent seule, aimerait bien animer ces soirées avec des discussions virtuelles spontanées et en temps réel sans s'exposer socialement étant donné sa personnalité quelque peu réservée.
+
 
 ## Arbre du parcours utilisateur
 <p align="center">
